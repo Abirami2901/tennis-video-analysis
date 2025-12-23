@@ -1,0 +1,14 @@
+# Dataset path should be the directory containing train/val/test folders
+path: /content/drive/MyDrive/KAVIGAI/second_data
+train: train/images  # relative to path
+val: val/images      # relative to path
+test: test/images    # relative to path
+
+# Class names
+names:
+  0: tennis ball
+  1: tennis player
+  2: net
+
+# Optional but recommended
+nc: 3  # number of classes
